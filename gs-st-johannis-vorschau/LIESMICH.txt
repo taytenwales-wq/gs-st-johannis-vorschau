@@ -1,0 +1,40 @@
+Grundschule St. Johannis Bayreuth – neues Website-Design
+=========================================================
+
+Ansehen: Datei "index.html" doppelklicken (öffnet im Browser). Alle Seiten sind
+untereinander verlinkt und funktionieren auch offline – nur die Fotos und PDFs
+werden von gs-st-johannis.de geladen (Internet nötig).
+
+Aufbau
+- index.html ................ Startseite
+- <ordner>/index.html ....... jede Unterseite (gleiche Adressen wie bisher)
+- assets/css/site.css ....... gesamtes Design (Herbstfarben ganz oben unter :root –
+                              für eine andere Jahreszeit nur diese Werte ändern)
+- assets/js/site.js ......... Menü, Untermenüs, Bildergalerie
+- assets/fonts/ ............. Schriften Fraunces, Nunito, Caveat – lokal eingebunden
+                              (keine Verbindung zu Google -> DSGVO-freundlich)
+
+Hinweis: Bilder und PDFs liegen weiterhin in der WordPress-Mediathek
+(/wp-content/uploads/). Beim Hochladen auf den Server diese also nicht löschen.
+Der Beitrag "Kleine Kunstwerke, große Herbstfreude" hat eine neue Adresse ohne
+Emoji: /kleine-kunstwerke-grosse-herbstfreude/
+
+Jahreszeiten
+------------
+Die Website wechselt automatisch nach Datum:
+  März–Mai = Frühling, Juni–August = Sommer,
+  September–November = Herbst, Dezember–Februar = Winter.
+Farben und Verzierungen (Blüten, Sonnenblumen, Blätter, Schneeflocken) ändern sich mit.
+
+Vorschau einer bestimmten Jahreszeit: an die Adresse anhängen
+  index.html#fruehling   index.html#sommer   index.html#herbst   index.html#winter
+Die Wahl bleibt im eigenen Browser gespeichert. Mit  index.html#auto  geht es zurück
+zur automatischen Jahreszeit.
+Farbwerte je Jahreszeit: assets/css/site.css, Abschnitt "Jahreszeiten".
+
+Jede Jahreszeit hat ihre eigene Stimmung: eigener Himmel, eigenes Licht auf dem
+Foto, eine Landschaft am unteren Rand der Startseite (Schneehügel mit Tannen,
+Blumenwiese, Sommerwiese mit Sonnenblumen, Laub mit Kürbissen) und leise
+Bewegung (Schneefall, Blütenblätter, Pollen und Schmetterlinge, fallendes Laub).
+Die Bewegung lässt sich über den kleinen Pause-Knopf unten rechts anhalten und
+ruht automatisch, wenn im System "Bewegung reduzieren" eingestellt ist.
